@@ -1,0 +1,217 @@
+{
+  "channel": {
+    "name": "PNR AyMaN",
+    "handle": "",
+    "tagline": "جيم بلاي احترافي، لقطات أسطورية، وشروحات ببجي موبايل وببجي بي سي",
+    "description": "أهلاً بيك في الموقع الرسمي لقناة PNR AyMaN — مكانك الواحد لكل ما يخص PUBG Mobile وPUBG PC: لقطات كلاتش، بطولات، بث مباشر، وأحدث أكواد الحساسية والتحكم.",
+    "logo": "assets/logo.jpg",
+    "heroImage": "assets/hero-bg.jpg",
+    "email": "amoohamed89@gmail.com",
+    "games": [
+      "PUBG Mobile",
+      "PUBG PC"
+    ]
+  },
+  "live": {
+    "isLive": false,
+    "platform": "YouTube",
+    "title": "بث مباشر: رانك وسكريمات مع المتابعين",
+    "schedule": "كل يوم الساعة 9 مساءً بتوقيت القاهرة",
+    "url": "https://www.youtube.com/channel/UC6ViHMyefm5BsK-uPE6qrhA/live"
+  },
+  "socials": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "label": "يوتيوب",
+      "handle": "@PNR_AyMaN",
+      "description": "فيديوهات كاملة، لقطات كلاتش، وبث مباشر يومي.",
+      "url": "https://www.youtube.com/channel/UC6ViHMyefm5BsK-uPE6qrhA",
+      "cta": "اشترك الآن"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "label": "تيك توك",
+      "handle": "@ayman_abdelkader",
+      "description": "مقاطع سريعة وأقوى لقطات السنايبر والمواجهات.",
+      "url": "https://www.tiktok.com/@ayman_abdelkader",
+      "cta": "تابعنا على تيك توك"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "label": "فيسبوك",
+      "handle": "@aymanabdelkaderr",
+      "description": "أخبار القناة، مواعيد الرومات، وتواصل مباشر مع الجمهور.",
+      "url": "https://www.facebook.com/aymanabdelkaderr",
+      "cta": "تابع الصفحة"
+    }
+  ],
+  "stats": [
+    {
+      "value": "Mobile & PC",
+      "label": "محتوى مزدوج للمنصتين"
+    },
+    {
+      "value": "Daily",
+      "label": "لقطات ومواجهات جديدة"
+    },
+    {
+      "value": "Live",
+      "label": "رومات وبث مع المتابعين"
+    },
+    {
+      "value": "Pro",
+      "label": "أكواد حساسية وتحكم مجربة"
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "title": "أقوى لقطات سنايبر وكلتشات رانك — PNR AyMaN",
+      "category": "لقطات",
+      "game": "PUBG Mobile",
+      "platform": "YouTube",
+      "duration": "08:42",
+      "date": "مثال — عدّل الرابط",
+      "url": "https://www.youtube.com/",
+      "thumbnail": "assets/hero-bg.jpg"
+    },
+    {
+      "id": "v2",
+      "title": "جيم بلاي كامل سولو ضد سكواد في إرانجل (PC)",
+      "category": "جيم بلاي",
+      "game": "PUBG PC",
+      "platform": "YouTube",
+      "duration": "16:15",
+      "date": "مثال — عدّل الرابط",
+      "url": "https://www.youtube.com/",
+      "thumbnail": "assets/hero-bg.jpg"
+    },
+    {
+      "id": "v3",
+      "title": "شرح أفضل إعدادات حساسية وجيروسكوب 2026",
+      "category": "شروحات",
+      "game": "PUBG Mobile",
+      "platform": "YouTube",
+      "duration": "06:30",
+      "date": "مثال — عدّل الرابط",
+      "url": "https://www.youtube.com/",
+      "thumbnail": "assets/hero-bg.jpg"
+    },
+    {
+      "id": "v4",
+      "title": "لقطة فليك شوت مجنونة في تيك توك 🔥",
+      "category": "لقطات",
+      "game": "PUBG PC",
+      "platform": "TikTok",
+      "duration": "00:45",
+      "date": "مثال — عدّل الرابط",
+      "url": "https://www.tiktok.com/@ayman_abdelkader",
+      "thumbnail": "assets/hero-bg.jpg"
+    },
+    {
+      "id": "v5",
+      "title": "كيف تثبت الأيم في المواجهات القريبة والمتوسطة؟",
+      "category": "شروحات",
+      "game": "PUBG PC",
+      "platform": "YouTube",
+      "duration": "10:08",
+      "date": "مثال — عدّل الرابط",
+      "url": "https://www.youtube.com/",
+      "thumbnail": "assets/hero-bg.jpg"
+    },
+    {
+      "id": "v6",
+      "title": "نهائي روم المتابعين — حماس لآخر زون",
+      "category": "جيم بلاي",
+      "game": "PUBG Mobile",
+      "platform": "Facebook",
+      "duration": "12:24",
+      "date": "مثال — عدّل الرابط",
+      "url": "https://www.facebook.com/aymanabdelkaderr",
+      "thumbnail": "assets/hero-bg.jpg"
+    }
+  ],
+  "settings": {
+    "mobile": {
+      "label": "PUBG Mobile",
+      "subtitle": "إعدادات الموبايل — عدّل الأكواد بأكوادك الحقيقية من ملف data.json",
+      "specs": [
+        {
+          "label": "الجهاز",
+          "value": "أضف نوع موبايلك هنا"
+        },
+        {
+          "label": "طريقة اللعب",
+          "value": "4 أصابع / جيروسكوب كامل"
+        },
+        {
+          "label": "الجرافيك",
+          "value": "Smooth / 90–120 FPS"
+        },
+        {
+          "label": "السيرفر",
+          "value": "Europe / Middle East"
+        }
+      ],
+      "codes": [
+        {
+          "title": "كود الحساسية (Sensitivity Code)",
+          "code": "XXXX-XXXX-XXXX-XXXX-XXX",
+          "note": "مناسب للمواجهات القريبة والرش بالـ M416"
+        },
+        {
+          "title": "كود التحكم (Layout Code)",
+          "code": "XXXX-XXXX-XXXX-XXXX-XXX",
+          "note": "توزيع أزرار سريع للاستجابة والحركة"
+        }
+      ]
+    },
+    "pc": {
+      "label": "PUBG PC",
+      "subtitle": "إعدادات الكمبيوتر — عدّل القيم بمواصفاتك الحقيقية من ملف data.json",
+      "specs": [
+        {
+          "label": "الماوس / DPI",
+          "value": "800 DPI (عدّل حسب ماوسك)"
+        },
+        {
+          "label": "General Sens",
+          "value": "35 — Vertical 1.0"
+        },
+        {
+          "label": "الريزولوشن",
+          "value": "1920×1080 — 144Hz+"
+        },
+        {
+          "label": "الجرافيك",
+          "value": "Competitive (Low / Textures High)"
+        }
+      ],
+      "codes": [
+        {
+          "title": "ملخص حساسية المناظير (Scope Sens)",
+          "code": "Gen: 35 | ADS: 32 | RedDot: 30 | 3x: 28 | 4x: 26",
+          "note": "قيمة افتراضية قابلة للتعديل من data.json"
+        },
+        {
+          "title": "مواصفات الجهاز (PC Setup)",
+          "code": "CPU: أضف المعالج | GPU: أضف كارت الشاشة | RAM: 16GB+",
+          "note": "حدّث مواصفات جهازك علشان تبان للمتابعين"
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "عن قناة PNR AyMaN",
+    "story": "رحلة جيم بلاي بدأت بحب المنافسة والمتعة. بنقدم محتوى متنوع بين PUBG Mobile وPUBG PC يجمع بين الحماس، الفايتات النظيفة، الشروحات العملية، والرومات التفاعلية مع أحلى مجتمع متابعين.",
+    "highlights": [
+      "تغطية مستمرة لأحدث تحديثات PUBG Mobile وPUBG PC",
+      "بث مباشر ورومات مفتوحة للتفاعل واللعب مع المتابعين",
+      "مشاركة إعدادات الحساسية والتحكم لتطوير مستواك",
+      "محتوى عربي خفيف، واضح، وبدون تطويل"
+    ]
+  }
+}

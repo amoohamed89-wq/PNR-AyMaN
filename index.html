@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PNR AyMaN — الموقع الرسمي لقناة ببجي</title>
+  <meta name="description" content="الموقع الرسمي لقناة PNR AyMaN — فيديوهات ولقطات وإعدادات ببجي موبايل وببجي بي سي على يوتيوب وتيك توك وفيسبوك." />
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="PNR AyMaN الرئيسية">
+        <img src="assets/logo.jpg" alt="لوجو PNR AyMaN" class="brand-logo" id="nav-logo" />
+        <div class="brand-text">
+          <span class="brand-name latin" id="nav-name">PNR AyMaN</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#platforms">المنصات</a>
+        <a href="#videos">الفيديوهات</a>
+        <a href="#settings">الإعدادات</a>
+        <a href="#about">عن القناة</a>
+        <a href="#contact">التواصل</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#live" class="live-pill" id="nav-live-pill">
+          <span class="live-dot"></span>
+          <span id="nav-live-text">البث</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="hero-bg" role="presentation"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-logo-wrap">
+        <img src="assets/logo.jpg" alt="شعار قناة PNR AyMaN" class="hero-logo" id="hero-logo" />
+      </div>
+
+      <div class="hero-badges">
+        <span class="badge badge-gold latin">PUBG Mobile</span>
+        <span class="badge badge-outline latin">PUBG PC</span>
+      </div>
+
+      <h1 class="hero-title latin" id="hero-title">PNR AyMaN</h1>
+      <p class="hero-tagline" id="hero-tagline">
+        جيم بلاي احترافي، لقطات أسطورية، وشروحات ببجي موبايل وببجي بي سي
+      </p>
+
+      <div class="hero-cta">
+        <a href="https://www.youtube.com/channel/UC6ViHMyefm5BsK-uPE6qrhA" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="hero-yt-btn">
+          اشترك الآن على يوتيوب
+        </a>
+        <a href="#videos" class="btn btn-ghost">شاهد آخر الفيديوهات</a>
+      </div>
+
+      <div class="hero-stats" id="hero-stats"></div>
+    </div>
+  </section>
+
+  <!-- Live Banner -->
+  <section class="section section-compact" id="live">
+    <div class="container">
+      <div class="live-card" id="live-card">
+        <div class="live-info">
+          <span class="live-status" id="live-status">جدول البث المباشر</span>
+          <h2 id="live-title">بث مباشر: رانك وسكريمات مع المتابعين</h2>
+          <p id="live-schedule">كل يوم الساعة 9 مساءً بتوقيت القاهرة</p>
+        </div>
+        <a href="https://www.youtube.com/channel/UC6ViHMyefm5BsK-uPE6qrhA/live" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="live-btn">
+          روح للبث المباشر
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platforms -->
+  <section class="section" id="platforms">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">تابعنا في كل مكان</span>
+        <h2>منصات قناة <span class="latin">PNR AyMaN</span></h2>
+        <p>كل روابط القناة الرسمية على يوتيوب وتيك توك وفيسبوك في مكان واحد.</p>
+      </div>
+      <div class="platforms-grid" id="platforms-grid"></div>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section class="section section-alt" id="videos">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">أحدث المحتوى</span>
+        <h2>آخر الفيديوهات واللقطات</h2>
+        <p>اختر التصنيف أو المنصة عشان توصل للقطات أو الشروحات اللي بتحبها بسرعة.</p>
+      </div>
+
+      <div class="filters-bar" id="filters-bar">
+        <div class="filter-group" id="category-filters" role="tablist" aria-label="تصفية حسب التصنيف">
+          <button class="chip active" data-filter-type="category" data-value="all">الكل</button>
+          <button class="chip" data-filter-type="category" data-value="لقطات">لقطات</button>
+          <button class="chip" data-filter-type="category" data-value="جيم بلاي">جيم بلاي</button>
+          <button class="chip" data-filter-type="category" data-value="شروحات">شروحات</button>
+        </div>
+        <div class="filter-group" id="game-filters" role="tablist" aria-label="تصفية حسب اللعبة">
+          <button class="chip active" data-filter-type="game" data-value="all">الموبايل و PC</button>
+          <button class="chip" data-filter-type="game" data-value="PUBG Mobile">Mobile</button>
+          <button class="chip" data-filter-type="game" data-value="PUBG PC">PC</button>
+        </div>
+      </div>
+
+      <div class="videos-grid" id="videos-grid"></div>
+    </div>
+  </section>
+
+  <!-- Settings -->
+  <section class="section" id="settings">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ركن اللاعب</span>
+        <h2>إعدادات الحساسية والتحكم</h2>
+        <p>بدّل بين ببجي موبايل وببجي PC، وانسخ الكود بضغطة واحدة.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="اختيار اللعبة">
+        <button class="tab active" data-tab="mobile" role="tab" aria-selected="true">
+          <span class="latin">PUBG Mobile</span>
+        </button>
+        <button class="tab" data-tab="pc" role="tab" aria-selected="false">
+          <span class="latin">PUBG PC</span>
+        </button>
+      </div>
+
+      <div class="settings-panel" id="settings-panel"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="about-card">
+        <div class="about-copy">
+          <span class="eyebrow">القصة</span>
+          <h2 id="about-title">عن قناة PNR AyMaN</h2>
+          <p id="about-story"></p>
+          <ul class="about-list" id="about-list"></ul>
+        </div>
+        <div class="about-emblem">
+          <img src="assets/logo.jpg" alt="شعار PNR AyMaN" id="about-logo" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div>
+          <span class="eyebrow">التواصل والرعايات</span>
+          <h2>عايز تتعاون أو تعلن معنا؟</h2>
+          <p>ابعتلنا رسالة مباشرة على الإيميل أو تواصل معنا عبر صفحة فيسبوك أو يوتيوب.</p>
+        </div>
+        <div class="contact-actions">
+          <div class="email-box">
+            <span class="latin" id="contact-email">amoohamed89@gmail.com</span>
+            <button class="btn btn-primary btn-sm" id="copy-email-btn" type="button">نسخ الإيميل</button>
+          </div>
+          <a href="mailto:amoohamed89@gmail.com" class="btn btn-ghost" id="mailto-btn">إرسال رسالة</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="لوجو PNR AyMaN" />
+        <div>
+          <strong class="latin">PNR AyMaN</strong>
+        </div>
+      </div>
+      <div class="footer-links" id="footer-links"></div>
+      <p class="footer-copy">© <span id="year">2026</span> <span class="latin">PNR AyMaN</span> — جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
