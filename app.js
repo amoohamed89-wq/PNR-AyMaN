@@ -13,7 +13,7 @@ const DEFAULT_DATA = {
     isLive: false,
     platform: "YouTube",
     title: "بث مباشر: رانك وسكريمات مع المتابعين",
-    schedule: "كل يوم الساعة 9 مساءً بتوقيت القاهرة",
+    schedule: "كل يوم جمعة الساعة 8 مساءً بتوقيت القاهرة",
     url: "https://www.youtube.com/channel/UC6ViHMyefm5BsK-uPE6qrhA/live"
   },
   socials: [
@@ -22,7 +22,7 @@ const DEFAULT_DATA = {
       name: "YouTube",
       label: "يوتيوب",
       handle: "@PNR_AyMaN",
-      description: "فيديوهات كاملة، لقطات كلاتش، وبث مباشر يومي.",
+      description: "فيديوهات كاملة، لقطات كلاتش، وبث مباشر كل جمعة الساعة 8 مساءً.",
       url: "https://www.youtube.com/channel/UC6ViHMyefm5BsK-uPE6qrhA",
       cta: "اشترك الآن"
     },
@@ -89,45 +89,50 @@ const DEFAULT_DATA = {
   settings: {
     mobile: {
       label: "PUBG Mobile",
-      subtitle: "إعدادات الموبايل — عدّل الأكواد بأكوادك الحقيقية من ملف data.json",
+      subtitle: "إعدادات RedMagic 10 Pro — قيم مؤقتة قابلة للتعديل من ملف data.json",
       specs: [
-        { label: "الجهاز", value: "أضف نوع موبايلك هنا" },
-        { label: "طريقة اللعب", value: "4 أصابع / جيروسكوب كامل" },
-        { label: "الجرافيك", value: "Smooth / 90–120 FPS" },
+        { label: "الجهاز", value: "RedMagic 10 Pro (ريد ماجيك 10 برو)" },
+        { label: "طريقة اللعب", value: "4 أصابع / جيروسكوب كامل (Always On)" },
+        { label: "الجرافيك", value: "Smooth / 120 FPS" },
         { label: "السيرفر", value: "Europe / Middle East" }
       ],
       codes: [
         {
-          title: "كود الحساسية (Sensitivity Code)",
-          code: "XXXX-XXXX-XXXX-XXXX-XXX",
-          note: "مناسب للمواجهات القريبة والرش بالـ M416"
+          title: "كود الحساسية (Sensitivity Code) — مؤقت",
+          code: "1-7435-8846-3421-0303-0728",
+          note: "كود مؤقت مناسب للمواجهات القريبة والرش بالـ M416 مع الجيروسكوب"
         },
         {
-          title: "كود التحكم (Layout Code)",
-          code: "XXXX-XXXX-XXXX-XXXX-XXX",
-          note: "توزيع أزرار سريع للاستجابة والحركة"
+          title: "كود التحكم 4 أصابع (Layout Code) — مؤقت",
+          code: "7275-1794-4178-8556-303",
+          note: "توزيع 4 أصابع سريع للاستجابة (السبابة اليسرى للإطلاق واليمنى للمنظار/البيك)"
+        },
+        {
+          title: "ملخص الجيروسكوب (Always On)",
+          code: "No Scope: 320% | Red Dot: 320% | 2x: 285% | 3x: 250% | 4x: 210% | 6x: 110% | 8x: 85%",
+          note: "قيم مقترحة لـ 120 FPS — تقدر تعدلها بكودك الحقيقي لاحقاً"
         }
       ]
     },
     pc: {
       label: "PUBG PC",
-      subtitle: "إعدادات الكمبيوتر — عدّل القيم بمواصفاتك الحقيقية من ملف data.json",
+      subtitle: "إعدادات ASUS ROG — قيم مؤقتة قابلة للتعديل من ملف data.json",
       specs: [
-        { label: "الماوس / DPI", value: "800 DPI" },
-        { label: "General Sens", value: "35 — Vertical 1.0" },
-        { label: "الريزولوشن", value: "1920×1080 — 144Hz+" },
-        { label: "الجرافيك", value: "Competitive" }
+        { label: "الجهاز", value: "ASUS ROG (أسوس روج)" },
+        { label: "الماوس / DPI", value: "800 DPI — Polling 1000Hz" },
+        { label: "General / Vertical", value: "Gen: 38 — Vertical 1.05" },
+        { label: "الجرافيك", value: "1920×1080 — Competitive (144Hz+)" }
       ],
       codes: [
         {
-          title: "ملخص حساسية المناظير (Scope Sens)",
-          code: "Gen: 35 | ADS: 32 | RedDot: 30 | 3x: 28 | 4x: 26",
-          note: "قيمة افتراضية قابلة للتعديل من data.json"
+          title: "ملخص حساسية المناظير (Scope Sens) — مؤقت",
+          code: "Gen: 38 | ADS: 34 | 2x: 34 | 3x: 35 | 4x: 35 | 6x: 32 | 8x: 22",
+          note: "إعدادات احترافية مؤقتة لـ 800 DPI وثبات الرش"
         },
         {
-          title: "مواصفات الجهاز (PC Setup)",
-          code: "CPU: أضف المعالج | GPU: أضف كارت الشاشة | RAM: 16GB+",
-          note: "حدّث مواصفات جهازك علشان تبان للمتابعين"
+          title: "إعدادات الماوس والجهاز (PC Setup)",
+          code: "Device: ASUS ROG | DPI: 800 | Polling: 1000Hz | Mouse Accel: Off",
+          note: "تقدر تضيف مواصفات الـ CPU وGPU وRAM لاحقاً من data.json"
         }
       ]
     }
